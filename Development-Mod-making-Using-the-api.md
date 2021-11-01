@@ -1,1 +1,0 @@
-Starting page for Mod makers.
